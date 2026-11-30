@@ -1,4 +1,4 @@
-# Machine-Learning-Projects
+# Machine Learning Projects
 
 Beginner machine learning projects in Python, written as Jupyter notebooks while learning the basics of supervised learning.
 
